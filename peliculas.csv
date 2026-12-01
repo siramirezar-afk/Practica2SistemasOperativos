@@ -1,0 +1,51 @@
+id,titulo,anio,genero,director
+1,El Padrino,1972,Drama,Francis Ford Coppola
+2,El Padrino Parte II,1974,Drama,Francis Ford Coppola
+3,Pulp Fiction,1994,Crimen,Quentin Tarantino
+4,El Senor de los Anillos La Comunidad del Anillo,2001,Fantasia,Peter Jackson
+5,El Senor de los Anillos Las Dos Torres,2002,Fantasia,Peter Jackson
+6,El Senor de los Anillos El Retorno del Rey,2003,Fantasia,Peter Jackson
+7,Matrix,1999,Ciencia Ficcion,Lana y Lilly Wachowski
+8,El Club de la Pelea,1999,Drama,David Fincher
+9,Forrest Gump,1994,Drama,Robert Zemeckis
+10,Interestelar,2014,Ciencia Ficcion,Christopher Nolan
+11,El Origen,2010,Ciencia Ficcion,Christopher Nolan
+12,El Caballero de la Noche,2008,Accion,Christopher Nolan
+13,Gladiador,2000,Accion,Ridley Scott
+14,Titanic,1997,Romance,James Cameron
+15,Avatar,2009,Ciencia Ficcion,James Cameron
+16,Parasitos,2019,Drama,Bong Joon-ho
+17,La La Land,2016,Musical,Damien Chazelle
+18,Whiplash,2014,Drama,Damien Chazelle
+19,El Resplandor,1980,Terror,Stanley Kubrick
+20,2001 Odisea del Espacio,1968,Ciencia Ficcion,Stanley Kubrick
+21,Volver al Futuro,1985,Ciencia Ficcion,Robert Zemeckis
+22,Jurassic Park,1993,Aventura,Steven Spielberg
+23,La Lista de Schindler,1993,Drama,Steven Spielberg
+24,Salvar al Soldado Ryan,1998,Belica,Steven Spielberg
+25,Tiburon,1975,Aventura,Steven Spielberg
+26,Alien el Octavo Pasajero,1979,Terror,Ridley Scott
+27,Blade Runner,1982,Ciencia Ficcion,Ridley Scott
+28,Taxi Driver,1976,Drama,Martin Scorsese
+29,Buenos Muchachos,1990,Crimen,Martin Scorsese
+30,El Lobo de Wall Street,2013,Drama,Martin Scorsese
+31,Ciudad de Dios,2002,Crimen,Fernando Meirelles
+32,El Laberinto del Fauno,2006,Fantasia,Guillermo del Toro
+33,La Forma del Agua,2017,Fantasia,Guillermo del Toro
+34,Coco,2017,Animacion,Lee Unkrich
+35,Intensamente,2015,Animacion,Pete Docter
+36,Up una Aventura de Altura,2009,Animacion,Pete Docter
+37,Wall-E,2008,Animacion,Andrew Stanton
+38,Toy Story,1995,Animacion,John Lasseter
+39,El Rey Leon,1994,Animacion,Roger Allers
+40,Spirited Away El Viaje de Chihiro,2001,Animacion,Hayao Miyazaki
+41,La Princesa Mononoke,1997,Animacion,Hayao Miyazaki
+42,Mi Vecino Totoro,1988,Animacion,Hayao Miyazaki
+43,Joker,2019,Drama,Todd Phillips
+44,1917,2019,Belica,Sam Mendes
+45,Mad Max Furia en el Camino,2015,Accion,George Miller
+46,Dunkerque,2017,Belica,Christopher Nolan
+47,Tenet,2020,Ciencia Ficcion,Christopher Nolan
+48,Oppenheimer,2023,Drama,Christopher Nolan
+49,Barbie,2023,Comedia,Greta Gerwig
+50,Historia de un Matrimonio,2019,Drama,Noah Baumbach
