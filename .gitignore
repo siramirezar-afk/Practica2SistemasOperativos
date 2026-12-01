@@ -1,0 +1,10 @@
+# Ejecutables generados
+servidor
+cliente
+
+# Dataset grande generado (se crea con: make dataset)
+peliculas_grande.csv
+
+# Objetos y temporales
+*.o
+*.log
